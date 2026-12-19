@@ -25,7 +25,9 @@
 <b><a href="https://eyver.my/monad">APP&nbsp;02:&nbsp;MONAD</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;（面向教练与现场比赛的&nbsp;PWA）</b><br><br>
 <b><a href="https://eyver.my/grabo/">EXT&nbsp;03:&nbsp;GRABO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;（CHROME&nbsp;扩展，下载你看到的内容）</b><br><br>
 <b><a href="https://pasa.web.app">APP&nbsp;04:&nbsp;PASA</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;（面向健身房的人脸门禁）</b><br><br>
-<b><a href="https://eyver.my/alvuelo/">APP&nbsp;05:&nbsp;ALVUELO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;（WINDOWS&nbsp;应用，语音听写）</b>
+<b><a href="https://eyver.my/alvuelo/">APP&nbsp;05:&nbsp;ALVUELO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;（WINDOWS&nbsp;应用，语音听写）</b><br><br>
+<b><a href="https://eyver.my/talvoz/">WEB&nbsp;06:&nbsp;TALVOZ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;（语音合成与配音工作室）</b><br><br>
+<b><a href="https://eyver.my/tamiz/">EXT&nbsp;07:&nbsp;TAMIZ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;（用于精简&nbsp;YOUTUBE&nbsp;的&nbsp;CHROME&nbsp;扩展）</b>
 </samp></p>
 
 <br>

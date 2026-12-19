@@ -26,7 +26,9 @@ build&nbsp;with.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs
 <b><a href="https://eyver.my/monad">APP&nbsp;02:&nbsp;MONAD</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(PWA&nbsp;FOR&nbsp;COACHES&nbsp;AND&nbsp;LIVE&nbsp;MEETS)</b><br><br>
 <b><a href="https://eyver.my/grabo/">EXT&nbsp;03:&nbsp;GRABO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(CHROME&nbsp;EXTENSION,&nbsp;DOWNLOADS)</b><br><br>
 <b><a href="https://pasa.web.app">APP&nbsp;04:&nbsp;PASA</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(FACE&nbsp;ACCESS&nbsp;CONTROL)</b><br><br>
-<b><a href="https://eyver.my/alvuelo/">APP&nbsp;05:&nbsp;ALVUELO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(WINDOWS&nbsp;APP,&nbsp;VOICE&nbsp;DICTATION)</b>
+<b><a href="https://eyver.my/alvuelo/">APP&nbsp;05:&nbsp;ALVUELO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(WINDOWS&nbsp;APP,&nbsp;VOICE&nbsp;DICTATION)</b><br><br>
+<b><a href="https://eyver.my/talvoz/">WEB&nbsp;06:&nbsp;TALVOZ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(VOICE&nbsp;AND&nbsp;DUBBING&nbsp;STUDIO)</b><br><br>
+<b><a href="https://eyver.my/tamiz/">EXT&nbsp;07:&nbsp;TAMIZ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(CHROME&nbsp;EXTENSION&nbsp;FOR&nbsp;YOUTUBE)</b>
 </samp></p>
 
 <br>

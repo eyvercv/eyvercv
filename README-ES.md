@@ -26,7 +26,9 @@ abierto&nbsp;con&nbsp;las&nbsp;que&nbsp;trabajo.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&n
 <b><a href="https://eyver.my/monad">APP&nbsp;02:&nbsp;MONAD</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(PWA&nbsp;PARA&nbsp;COACHES&nbsp;Y&nbsp;MEETS&nbsp;EN&nbsp;VIVO)</b><br><br>
 <b><a href="https://eyver.my/grabo/">EXT&nbsp;03:&nbsp;GRABO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(EXTENSIÓN&nbsp;DE&nbsp;CHROME,&nbsp;DESCARGAS)</b><br><br>
 <b><a href="https://pasa.web.app">APP&nbsp;04:&nbsp;PASA</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(CONTROL&nbsp;DE&nbsp;ACCESO&nbsp;FACIAL)</b><br><br>
-<b><a href="https://eyver.my/alvuelo/">APP&nbsp;05:&nbsp;ALVUELO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(APP&nbsp;DE&nbsp;WINDOWS,&nbsp;DICTADO&nbsp;POR&nbsp;VOZ)</b>
+<b><a href="https://eyver.my/alvuelo/">APP&nbsp;05:&nbsp;ALVUELO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(APP&nbsp;DE&nbsp;WINDOWS,&nbsp;DICTADO&nbsp;POR&nbsp;VOZ)</b><br><br>
+<b><a href="https://eyver.my/talvoz/">WEB&nbsp;06:&nbsp;TALVOZ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(ESTUDIO&nbsp;DE&nbsp;VOZ&nbsp;Y&nbsp;DOBLAJE)</b><br><br>
+<b><a href="https://eyver.my/tamiz/">EXT&nbsp;07:&nbsp;TAMIZ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(EXTENSIÓN&nbsp;DE&nbsp;CHROME&nbsp;PARA&nbsp;YOUTUBE)</b>
 </samp></p>
 
 <br>
